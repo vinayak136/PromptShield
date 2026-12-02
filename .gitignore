@@ -1,0 +1,30 @@
+# Data & generated artifacts (large - download/regenerate with the scripts)
+data/
+prompt/data/
+image_dataset/
+newModelSaves/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.parquet
+*.npy
+*.npz
+
+# Secrets
+.env
+*.key
+secrets.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
